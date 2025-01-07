@@ -41,6 +41,6 @@ class TwoFactorAuthentication::Challenge::SecurityKeysController < ApplicationCo
     end
 
     def credential
-      @credential ||= WebAuthn::Credential.from_get(params.require(:credential))
+      @credential ||= WebAuthn::Credential.from_get(params.expect(credential: Hash))
     end
 end

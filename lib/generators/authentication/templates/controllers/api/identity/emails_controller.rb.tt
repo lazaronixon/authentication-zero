@@ -15,7 +15,7 @@ class Identity::EmailsController < ApplicationController
     end
 
     def user_params
-      params.permit(:email, :password_challenge).with_defaults(password_challenge: "")
+      params.expect(email: String, password_challenge: String.default(""))
     end
 
     def render_show

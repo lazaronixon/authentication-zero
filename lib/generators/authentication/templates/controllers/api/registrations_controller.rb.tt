@@ -14,7 +14,7 @@ class RegistrationsController < ApplicationController
 
   private
     def user_params
-      params.permit(:email, :password, :password_confirmation)
+      params.expect(email: String, password: String, password_confirmation: String)
     end
 
     def send_email_verification
