@@ -1,3 +1,3 @@
 module AuthenticationZero
-  VERSION = "4.0.4"
+  VERSION = "4.0.6"
 end

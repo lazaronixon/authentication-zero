@@ -18,7 +18,7 @@ class SessionsController < ApplicationController
 
       render json: @session, status: :created
     else
-      render json: { error: "That email or password is incorrect" }, status: :unauthorized
+      render json: { error: I18n.t("errors.messages.invalid") }, status: :unauthorized
     end
   end
 
