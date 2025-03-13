@@ -1,5 +1,9 @@
 ## New version
 
+## Authentication Zero 4.0.6 ##
+
+* I18n when have error on sign in process
+
 ## Authentication Zero 4.0.3 ##
 
 * We don't need to add `config.action_mailer.default_url_options` anymore
