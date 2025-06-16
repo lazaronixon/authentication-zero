@@ -60,7 +60,6 @@ class AuthenticationGenerator < Rails::Generators::Base
     migration_template "migrations/create_events_migration.rb", "#{db_migrate_path}/create_events.rb" if options.trackable?
     migration_template "migrations/create_recovery_codes_migration.rb", "#{db_migrate_path}/create_recovery_codes.rb" if two_factor?
     migration_template "migrations/create_security_keys_migration.rb", "#{db_migrate_path}/create_security_keys.rb" if webauthn?
-    migration_template "migrations/create_sign_in_tokens_migration.rb", "#{db_migrate_path}/create_sign_in_tokens_migration.rb" if passwordless?
   end
 
   def create_models
@@ -72,7 +71,6 @@ class AuthenticationGenerator < Rails::Generators::Base
     template "models/recovery_code.rb", "app/models/recovery_code.rb" if two_factor?
     template "models/security_key.rb", "app/models/security_key.rb" if webauthn?
     template "models/session.rb", "app/models/session.rb"
-    template "models/sign_in_token.rb", "app/models/sign_in_token.rb" if passwordless?
     template "models/user.rb", "app/models/user.rb"
   end
 

@@ -21,7 +21,9 @@ class User < ApplicationRecord
   has_many :security_keys, dependent: :destroy
   <%- end -%>
   <%- if passwordless? -%>
-  has_many :sign_in_tokens, dependent: :destroy
+  generates_token_for :passwordless_sign_in, expires_in: 1.day do
+    "#{email}-#{updated_at.to_i}"
+  end
   <%- end -%>
   <%- if options.trackable? -%>
   has_many :events, dependent: :destroy
