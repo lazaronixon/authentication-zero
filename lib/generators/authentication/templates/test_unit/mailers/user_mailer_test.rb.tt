@@ -16,4 +16,10 @@ class UserMailerTest < ActionMailer::TestCase
     assert_equal "Verify your email", mail.subject
     assert_equal [@user.email], mail.to
   end
+
+  test "passwordless_sign_in" do
+    mail = UserMailer.with(user: @user).passwordless_sign_in
+    assert_equal "Your sign in link", mail.subject
+    assert_equal [@user.email], mail.to
+  end
 end
