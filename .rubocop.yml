@@ -1,4 +1,4 @@
-inherit_from: https://raw.githubusercontent.com/rails/rails/v7.0.4/.rubocop.yml
+inherit_from: https://raw.githubusercontent.com/rails/rails/v8.0.3/.rubocop.yml
 
 Style/HashSyntax:
   Exclude:
