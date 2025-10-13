@@ -18,14 +18,14 @@ jobs:
       - name: Install Ruby and gems
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.2"
+          ruby-version: "3.4"
           bundler-cache: true
 
       - name: Install the latest Rails gem
-        run: gem install rails -v "7.2.1"
+        run: gem install rails -v "8.0.3"
 
       - name: Install Rubocop
-        run: gem install rubocop rubocop-performance rubocop-minitest rubocop-packaging rubocop-minitest rubocop-rails
+        run: gem install rubocop rubocop-performance rubocop-minitest rubocop-packaging rubocop-rails rubocop-md
 
       - name: Install Brakeman
         run: gem install brakeman
@@ -61,14 +61,14 @@ jobs:
       - name: Install Ruby and gems
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.2"
+          ruby-version: "3.4"
           bundler-cache: true
 
       - name: Install the latest Rails gem
-        run: gem install rails -v "7.2.1"
+        run: gem install rails -v "8.0.3"
 
       - name: Install Rubocop
-        run: gem install rubocop rubocop-performance rubocop-minitest rubocop-packaging rubocop-minitest rubocop-rails
+        run: gem install rubocop rubocop-performance rubocop-minitest rubocop-packaging rubocop-rails rubocop-md
 
       - name: Install Brakeman
         run: gem install brakeman
