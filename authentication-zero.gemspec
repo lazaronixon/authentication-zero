@@ -20,6 +20,4 @@ Gem::Specification.new do |spec|
     `git ls-files -z`.split("\x0").reject { |f| f.match(%r{^(test|spec|features)/}) }
   end
 
-  # For translations, depend on the i18n gem
-  spec.add_dependency "i18n", "~> 7.0"
 end
