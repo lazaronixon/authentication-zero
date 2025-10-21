@@ -58,6 +58,7 @@ Since Authentication Zero generates this code into your application instead of b
 - Send invitations (--invitable)
 - "Sign-in as" button (--masqueradable)
 - Multi-tentant application (--tenantable)
+- Add default locale files for en, de, ja (--i18n)
 
 ## Generated code
 
