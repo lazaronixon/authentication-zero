@@ -21,5 +21,5 @@ Gem::Specification.new do |spec|
   end
 
   # For translations, depend on the i18n gem
-  spec.add_dependency "i18n", ">= 7.0"
+  spec.add_dependency "i18n", "~> 7.0"
 end
