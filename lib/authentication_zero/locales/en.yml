@@ -157,6 +157,11 @@ en:
             verify_activate: "Verify and activate"
             back: "Back"
     user_mailer:
+      subjects:
+        password_reset: "Reset your password"
+        email_verification: "Verify your email"
+        passwordless: "Your sign in link"
+        invitation_instructions: "Invitation instructions"
       email_verification:
         greeting: "Hey there,"
         confirmation_text: "This is to confirm that %{email} is the email you want to use on your account. If you ever lose your password, that's where we'll email a reset link."

@@ -3,21 +3,21 @@ class UserMailer < ApplicationMailer
     @user = params[:user]
     @signed_id = @user.generate_token_for(:password_reset)
 
-    mail to: @user.email, subject: "Reset your password"
+    mail to: @user.email, subject: t('authentication_zero.user_mailer.subjects.password_reset')
   end
 
   def email_verification
     @user = params[:user]
     @signed_id = @user.generate_token_for(:email_verification)
 
-    mail to: @user.email, subject: "Verify your email"
+    mail to: @user.email, subject: t('authentication_zero.user_mailer.subjects.email_verification')
   end
   <%- if passwordless? %>
   def passwordless
     @user = params[:user]
     @signed_id = @user.sign_in_tokens.create.signed_id(expires_in: 1.day)
 
-    mail to: @user.email, subject: "Your sign in link"
+    mail to: @user.email, subject: t('authentication_zero.user_mailer.subjects.passwordless')
   end
   <%- end -%>
   <%- if invitable? %>
@@ -25,7 +25,7 @@ class UserMailer < ApplicationMailer
     @user = params[:user]
     @signed_id = @user.generate_token_for(:password_reset)
 
-    mail to: @user.email, subject: "Invitation instructions"
+    mail to: @user.email, subject: t('authentication_zero.user_mailer.subjects.invitation_instructions')
   end
   <%- end -%>
 end
