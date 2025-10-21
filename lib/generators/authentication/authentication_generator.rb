@@ -15,6 +15,7 @@ class AuthenticationGenerator < Rails::Generators::Base
   class_option :invitable,     type: :boolean, desc: "Add sending invitations"
   class_option :masqueradable, type: :boolean, desc: "Add sign-in as button functionallity"
   class_option :tenantable,    type: :boolean, desc: "Add artifacts to implement a row-level tenant app"
+  class_option :i18n,          type: :boolean, desc: "Add default locale files (en, de, ja) to config/locales/authentication"
 
   source_root File.expand_path("templates", __dir__)
 
@@ -41,6 +42,10 @@ class AuthenticationGenerator < Rails::Generators::Base
 
     if webauthn?
       gem "webauthn", comment: "Use webauthn for making rails become a conformant web authn relying party [https://github.com/cedarcode/webauthn-ruby]"
+    end
+
+    if i18n?
+      gem "rails-i18n", "~> 8.0.0", comment: "Use rails-i18n gem for translation [https://github.com/svenfuchs/rails-i18n]"
     end
   end
 
@@ -206,6 +211,13 @@ class AuthenticationGenerator < Rails::Generators::Base
     route 'get  "sign_in", to: "sessions#new"' unless options.api?
   end
 
+  def copy_i18n_files
+    if options.i18n?
+      # Copy from locales to app
+      directory "i18n/locales", "config/locales/authentication", force: false
+    end
+  end
+
   def create_test_files
     directory "test_unit/controllers/#{format}", "test/controllers"
     directory "test_unit/mailers/", "test/mailers"
@@ -255,5 +267,9 @@ class AuthenticationGenerator < Rails::Generators::Base
 
     def node?
       Rails.root.join("package.json").exist?
+    end
+
+    def i18n?
+      options.i18n?
     end
 end
