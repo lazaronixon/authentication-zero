@@ -44,10 +44,12 @@ de:
           save_changes: "Änderungen speichern"
         new:
           forgot_your_password: "Passwort vergessen?"
+          email: "E-Mail"
           send_password_reset_email: "E-Mail zum Zurücksetzen des Passworts senden"
     invitations:
       new:
           send_invitation: "Einladung senden"
+          email: "E-Mail"
           send_an_invitation: "Eine Einladung senden"
           back: "Zurück"
     passwords:
@@ -61,6 +63,9 @@ de:
     registrations:
       new:
           sign_up: "Registrieren"
+          email: "E-Mail"
+          password: "Passwort"
+          password_confirmation: "Passwort-Bestätigung"
           password_minimum: "Mindestens 12 Zeichen."
     sessions:
       index:
@@ -72,6 +77,8 @@ de:
           back: "Zurück"
       new:
           sign_in: "Anmelden"
+          email: "E-Mail"
+          password: "Passwort"
           sign_in_without_password: "Ohne Passwort anmelden"
           sign_in_with_omniauth: "Mit OmniAuth anmelden"
           sign_up: "Registrieren"
@@ -79,6 +86,7 @@ de:
       passwordlesses:
         new:
           sign_in_without_password: "Ohne Passwort anmelden"
+          email: "E-Mail"
           sign_in: "Anmelden"
       sudos:
         new:

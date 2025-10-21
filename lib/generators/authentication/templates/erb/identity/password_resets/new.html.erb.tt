@@ -4,7 +4,7 @@
 
 <%%= form_with(url: identity_password_reset_path) do |form| %>
   <div>
-    <%%= form.label :email, style: "display: block" %>
+    <%%= form.label :email, t('authentication_zero.identity.password_resets.new.email'), style: "display: block" %>
     <%%= form.email_field :email, required: true, autofocus: true %>
   </div>
 

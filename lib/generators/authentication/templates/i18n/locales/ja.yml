@@ -44,10 +44,12 @@ ja:
           save_changes: "変更を保存"
         new:
           forgot_your_password: "パスワードをお忘れですか？"
+          email: "メールアドレス"
           send_password_reset_email: "パスワードリセットメールを送信"
     invitations:
       new:
           send_invitation: "招待を送信"
+          email: "メールアドレス"
           send_an_invitation: "招待を送信"
           back: "戻る"
     passwords:
@@ -61,6 +63,9 @@ ja:
     registrations:
       new:
           sign_up: "新規登録"
+          email: "メールアドレス"
+          password: "パスワード"
+          password_confirmation: "パスワード確認"
           password_minimum: "12文字以上。"
     sessions:
       index:
@@ -72,6 +77,8 @@ ja:
           back: "戻る"
       new:
           sign_in: "ログイン"
+          email: "メールアドレス"
+          password: "パスワード"
           sign_in_without_password: "パスワードなしでログイン"
           sign_in_with_omniauth: "OmniAuthでログイン"
           sign_up: "新規登録"
@@ -79,6 +86,7 @@ ja:
       passwordlesses:
         new:
           sign_in_without_password: "パスワードなしでログイン"
+          email: "メールアドレス"
           sign_in: "ログイン"
       sudos:
         new:

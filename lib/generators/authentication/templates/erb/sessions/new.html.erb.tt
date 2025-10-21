@@ -5,12 +5,12 @@
 
 <%%= form_with(url: sign_in_path) do |form| %>
   <div>
-    <%%= form.label :email, style: "display: block" %>
+    <%%= form.label :email, t('authentication_zero.sessions.new.email'), style: "display: block" %>
     <%%= form.email_field :email, value: params[:email_hint], required: true, autofocus: true, autocomplete: "email" %>
   </div>
 
   <div>
-    <%%= form.label :password, style: "display: block" %>
+    <%%= form.label :password, t('authentication_zero.sessions.new.password'), style: "display: block" %>
     <%%= form.password_field :password, required: true, autocomplete: "current-password" %>
   </div>
 
