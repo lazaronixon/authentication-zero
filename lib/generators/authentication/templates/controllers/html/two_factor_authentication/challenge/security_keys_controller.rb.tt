@@ -14,7 +14,7 @@ class TwoFactorAuthentication::Challenge::SecurityKeysController < ApplicationCo
     if @user.security_keys.exists?(external_id: credential.id)
       sign_in_and_redirect_to_root
     else
-      render json: { error: "Verification failed: #{e.message}" }, status: :unprocessable_entity
+      render json: { error: t('authentication_zero.controllers.two_factor_authentication.challenge.security_keys.create.verification_failed', error: e.message) }, status: :unprocessable_entity
     end
   end
 
@@ -22,7 +22,7 @@ class TwoFactorAuthentication::Challenge::SecurityKeysController < ApplicationCo
     def set_user
       @user = User.find_signed!(session[:challenge_token], purpose: :authentication_challenge)
     rescue StandardError
-      redirect_to sign_in_path, alert: "That's taking too long. Please re-enter your password and try again"
+      redirect_to sign_in_path, alert: t('authentication_zero.controllers.two_factor_authentication.challenge.security_keys.set_user.taking_too_long')
     end
 
     def sign_in_and_redirect_to_root

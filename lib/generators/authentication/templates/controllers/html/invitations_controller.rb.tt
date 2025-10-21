@@ -8,7 +8,7 @@ class InvitationsController < ApplicationController
 
     if @user.save
       send_invitation_instructions
-      redirect_to new_invitation_path, notice: "An invitation email has been sent to #{@user.email}"
+      redirect_to new_invitation_path, notice: t('authentication_zero.controllers.invitations.create.invitation_sent', email: @user.email)
     else
       render :new, status: :unprocessable_entity
     end

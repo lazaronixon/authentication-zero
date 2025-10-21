@@ -156,6 +156,86 @@ en:
             enter_code_instructions: "After scanning with your camera, the app will generate a six-digit code. Enter it here:"
             verify_activate: "Verify and activate"
             back: "Back"
+    controllers:
+      invitations:
+        create:
+          invitation_sent: "An invitation email has been sent to %{email}"
+      masquerades:
+        create:
+          signed_in_successfully: "Signed in successfully"
+        authorize:
+          must_be_in_development: "You must be in development"
+      passwords:
+        update:
+          password_changed: "Your password has been changed"
+      registrations:
+        create:
+          welcome_signed_up: "Welcome! You have signed up successfully"
+      sessions:
+        create:
+          signed_in_successfully: "Signed in successfully"
+          incorrect_email_or_password: "That email or password is incorrect"
+        destroy:
+          session_logged_out: "That session has been logged out"
+      identity:
+        email_verifications:
+          show:
+            thank_you_verified: "Thank you for verifying your email address"
+          create:
+            verification_email_sent: "We sent a verification email to your email address"
+        emails:
+          update:
+            email_changed: "Your email has been changed"
+        password_resets:
+          create:
+            check_email_reset_instructions: "Check your email for reset instructions"
+            cant_reset_until_verified: "You can't reset your password until you verify your email"
+          update:
+            password_reset_success: "Your password was reset successfully. Please sign in"
+          set_user:
+            invalid_reset_link: "That password reset link is invalid"
+      sessions:
+        omniauth:
+          create:
+            signed_in_successfully: "Signed in successfully"
+            authentication_failed: "Authentication failed"
+        passwordlesses:
+          edit:
+            signed_in_successfully: "Signed in successfully"
+          create:
+            check_email_sign_in_instructions: "Check your email for sign in instructions"
+            cant_sign_in_until_verified: "You can't sign in until you verify your email"
+          set_user:
+            invalid_sign_in_link: "That sign in link is invalid"
+        sudos:
+          create:
+            incorrect_password: "The password you entered is incorrect"
+      two_factor_authentication:
+        challenge:
+          recovery_codes:
+            create:
+              code_didnt_work: "That code didn't work. Please try again"
+            set_user:
+              taking_too_long: "That's taking too long. Please re-enter your password and try again"
+          security_keys:
+            create:
+              verification_failed: "Verification failed: %{error}"
+            set_user:
+              taking_too_long: "That's taking too long. Please re-enter your password and try again"
+          totps:
+            create:
+              code_didnt_work: "That code didn't work. Please try again"
+            set_user:
+              taking_too_long: "That's taking too long. Please re-enter your password and try again"
+        profile:
+          recovery_codes:
+            create:
+              new_codes_generated: "Your new recovery codes have been generated"
+          security_keys:
+            update:
+              changes_saved: "Your changes have been saved"
+            destroy:
+              security_key_removed: "%{name} has been removed"
     user_mailer:
       subjects:
         password_reset: "Reset your password"

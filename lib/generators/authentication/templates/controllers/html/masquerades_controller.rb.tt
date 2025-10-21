@@ -6,7 +6,7 @@ class MasqueradesController < ApplicationController
     session_record = @user.sessions.create!
     cookies.signed.permanent[:session_token] = { value: session_record.id, httponly: true }
 
-    redirect_to root_path, notice: "Signed in successfully"
+    redirect_to root_path, notice: t('authentication_zero.controllers.masquerades.create.signed_in_successfully')
   end
 
   private
@@ -15,6 +15,6 @@ class MasqueradesController < ApplicationController
     end
 
     def authorize
-      redirect_to(root_path, alert: "You must be in development") unless Rails.env.development?
+      redirect_to(root_path, alert: t('authentication_zero.controllers.masquerades.authorize.must_be_in_development')) unless Rails.env.development?
     end
 end
