@@ -1,0 +1,270 @@
+ja:
+  authentication_zero:
+    home:
+      index:
+        signed_as: "%{email}としてログイン中"
+        login_and_verification: "ログインと認証"
+        change_password: "パスワードを変更"
+        change_email_address: "メールアドレスを変更"
+        two_factor_authentication: "2要素認証"
+        recovery_codes: "リカバリーコード"
+        security_keys: "セキュリティキー"
+        send_invitation: "招待を送信"
+        signin_as_last_user: "最後のユーザーとしてログイン"
+        access_history: "アクセス履歴"
+        devices_sessions: "デバイスとセッション"
+        activity_log: "アクティビティログ"
+        log_out: "ログアウト"
+    authentications:
+      events:
+        index:
+          activity_log: "アクティビティログ"
+          user_agent: "ユーザーエージェント:"
+          action: "アクション:"
+          ip_address: "IPアドレス:"
+          created_at: "作成日時:"
+          back: "戻る"
+    identity:
+      emails:
+        edit:
+          change_your_email: "メールアドレスを変更"
+          verify_your_email: "メールアドレスを認証"
+          verification_sent: "下記のアドレスに認証メールを送信しました。このメールを確認し、指示に従ってメールアドレスがあなたのものかを確認してください。"
+          re_send_verification_email: "認証メールを再送信"
+          new_email: "新しいメールアドレス"
+          password_challenge: "パスワード確認"
+          save_changes: "変更を保存"
+          back: "戻る"
+      password_resets:
+        edit:
+          reset_your_password: "パスワードをリセット"
+          new_password: "新しいパスワード"
+          confirm_new_password: "新しいパスワードを確認"
+          password_minimum: "12文字以上。"
+          save_changes: "変更を保存"
+        new:
+          forgot_your_password: "パスワードをお忘れですか？"
+          send_password_reset_email: "パスワードリセットメールを送信"
+    invitations:
+      new:
+          send_invitation: "招待を送信"
+          send_an_invitation: "招待を送信"
+          back: "戻る"
+    passwords:
+      edit:
+          change_your_password: "パスワードを変更"
+          new_password: "新しいパスワード"
+          confirm_new_password: "新しいパスワードを確認"
+          password_minimum: "12文字以上。"
+          save_changes: "変更を保存"
+          back: "戻る"
+    registrations:
+      new:
+          sign_up: "新規登録"
+          password_minimum: "12文字以上。"
+    sessions:
+      index:
+          devices_sessions: "デバイスとセッション"
+          user_agent: "ユーザーエージェント:"
+          ip_address: "IPアドレス:"
+          created_at: "作成日時:"
+          log_out: "ログアウト"
+          back: "戻る"
+      new:
+          sign_in: "ログイン"
+          sign_in_without_password: "パスワードなしでログイン"
+          sign_in_with_omniauth: "OmniAuthでログイン"
+          sign_up: "新規登録"
+          forgot_your_password: "パスワードをお忘れですか？"
+      passwordlesses:
+        new:
+          sign_in_without_password: "パスワードなしでログイン"
+          sign_in: "ログイン"
+      sudos:
+        new:
+          enter_password_to_continue: "続行するにはパスワードを入力してください"
+          continue: "続行"
+          why_asking: "なぜこれを尋ねるのですか？"
+          protection_explanation: "アカウントをより安全に保護するため、機密性の高い操作を実行する前にパスワードの確認をお願いする場合があります。"
+          forgot_password: "パスワードをお忘れですか？"
+          reset_help: "続行できるように%{link}いたします。"
+          reset_link_text: "リセット"
+    two_factor_authentication:
+      challenge:
+        recovery_codes:
+          new:
+            enter_recovery_code: "OK、下記にリカバリーコードのいずれかを入力してください："
+            continue: "続行"
+            access_instructions: "アカウントにアクセスするには、2要素認証デバイスを設定した際に保存したリカバリーコード（例：xxxxxxxxxx）のいずれかを入力してください。"
+        security_keys:
+          new:
+            verify_with_security_key: "セキュリティキーで認証してください。"
+            use_security_key: "セキュリティキーを使用"
+            security_key_instructions: "セキュリティキーを準備してください。USBタイプの場合は今すぐ挿入し、求められたらアクティベーションキーを押してください。"
+        totps:
+          new:
+            enter_2fa_code: "次に、電話の2FA認証アプリを開き、下記の6桁のコードを入力してください："
+            verify: "認証"
+            dont_have_phone: "電話をお持ちですか？"
+            use_recovery_code: "リカバリーコードを使用してアカウントにアクセス"
+            use_security_key: "セキュリティキーを使用してアカウントにアクセス"
+      profile:
+        recovery_codes:
+          index:
+            two_factor_recovery_codes: "2要素認証リカバリーコード"
+            recovery_codes_description: "リカバリーコードは、電話を紛失した場合（または手元にない場合）にログインする方法を提供します。これらを保存し、安全な場所に保管してください。"
+            ok_done: "OK、完了しました"
+            need_new_codes: "新しいリカバリーコードが必要ですか？"
+            new_codes_warning: "コードが第三者の手に渡ったと思われる場合は、新しいセットを取得できます。新しいコードを保存してください。古いコードは機能しなくなります。"
+            generate_new_codes: "新しいリカバリーコードを生成"
+        security_keys:
+          _form_confirm:
+            one_more_step: "もう一つのステップ。このセキュリティキーに覚えやすいニックネームを付けてください。"
+            name: "名前"
+            example: "例：Macbook Touch ID"
+            save: "保存"
+          _form_edit:
+            name: "名前"
+            example: "例：Macbook Touch ID"
+            save_changes: "変更を保存"
+            remove_security_key: "このセキュリティキーを削除..."
+          edit:
+            edit_security_key: "セキュリティキーを編集"
+          index:
+            security_keys: "セキュリティキー"
+            security_keys_description: "セキュリティキーは、IDを認証するために使用されるハードウェアデバイスです。例えば、組み込みの指紋リーダー、USBキー、またはWindows Helloのようなログオンシステムです。"
+            add_security_key: "セキュリティキーを追加"
+            back: "戻る"
+          new:
+            add_security_key: "セキュリティキーを追加"
+            ready_instructions: "セキュリティキーを準備してください。USBタイプの場合は今すぐ挿入し、求められたらアクティベーションキーを押してください。"
+            im_ready: "準備できました、始めましょう"
+        totps:
+          new:
+            replace_existing_2fa: "既存の2FA設定を置き換えますか？"
+            already_protected: "あなたのアカウントはすでに2要素認証で保護されています。新しく電話や認証アプリに切り替える場合は、この設定を置き換えることができます。"
+            continue_warning: "続行しますか？既存の2FA設定は機能しなくなります。"
+            yes_replace: "はい、2FA設定を置き換えます"
+            upgrade_security: "2FAでセキュリティを強化"
+            step1_get_app: "ステップ1：認証アプリを入手"
+            get_app_instructions: "まず、電話に2FA認証アプリが必要です。%{strong_text}"
+            skip_if_have: "すでに持っている場合はステップ2をスキップしてください。"
+            recommend_app: "持っていない場合や不明な場合は、Microsoft Authenticatorをお勧めします。iPhone版はApple App Store、Android版はGoogle Play Storeで無料ダウンロードできます。今すぐ電話を取り、ストアで検索してインストールしてください。"
+            step2_scan_enter: "ステップ2：スキャンしてコードを入力"
+            scan_instructions: "次に、認証アプリを開き、「QRコードをスキャン」または「+」をタップし、求められたら電話のカメラを下記のQRコード画像に向けます。"
+            point_camera: "カメラをここに向ける"
+            enter_code_instructions: "カメラでスキャンした後、アプリが6桁のコードを生成します。ここに入力してください："
+            verify_activate: "認証して有効化"
+            back: "戻る"
+    controllers:
+      invitations:
+        create:
+          invitation_sent: "%{email}に招待メールが送信されました"
+      masquerades:
+        create:
+          signed_in_successfully: "ログインに成功しました"
+        authorize:
+          must_be_in_development: "開発環境である必要があります"
+      passwords:
+        update:
+          password_changed: "パスワードが変更されました"
+      registrations:
+        create:
+          welcome_signed_up: "ようこそ！登録が完了しました"
+      sessions:
+        create:
+          signed_in_successfully: "ログインに成功しました"
+          incorrect_email_or_password: "メールアドレスまたはパスワードが正しくありません"
+        destroy:
+          session_logged_out: "このセッションはログアウトされました"
+      identity:
+        email_verifications:
+          show:
+            thank_you_verified: "メールアドレスの認証ありがとうございます"
+          create:
+            verification_email_sent: "メールアドレスに認証メールを送信しました"
+        emails:
+          update:
+            email_changed: "メールアドレスが変更されました"
+        password_resets:
+          create:
+            check_email_reset_instructions: "リセット手順をメールで確認してください"
+            cant_reset_until_verified: "メール認証後にパスワードをリセットできます"
+          update:
+            password_reset_success: "パスワードが正常にリセットされました。ログインしてください"
+          set_user:
+            invalid_reset_link: "このパスワードリセットリンクは無効です"
+      sessions:
+        omniauth:
+          create:
+            signed_in_successfully: "ログインに成功しました"
+            authentication_failed: "認証に失敗しました"
+        passwordlesses:
+          edit:
+            signed_in_successfully: "ログインに成功しました"
+          create:
+            check_email_sign_in_instructions: "ログイン手順をメールで確認してください"
+            cant_sign_in_until_verified: "メール認証後にログインできます"
+          set_user:
+            invalid_sign_in_link: "このログインリンクは無効です"
+        sudos:
+          create:
+            incorrect_password: "入力されたパスワードが正しくありません"
+      two_factor_authentication:
+        challenge:
+          recovery_codes:
+            create:
+              code_didnt_work: "このコードは機能しませんでした。もう一度お試しください"
+            set_user:
+              taking_too_long: "時間がかかりすぎています。パスワードを再入力して、もう一度お試しください"
+          security_keys:
+            create:
+              verification_failed: "認証に失敗しました：%{error}"
+            set_user:
+              taking_too_long: "時間がかかりすぎています。パスワードを再入力して、もう一度お試しください"
+          totps:
+            create:
+              code_didnt_work: "このコードは機能しませんでした。もう一度お試しください"
+            set_user:
+              taking_too_long: "時間がかかりすぎています。パスワードを再入力して、もう一度お試しください"
+        profile:
+          recovery_codes:
+            create:
+              new_codes_generated: "新しいリカバリーコードが生成されました"
+          security_keys:
+            update:
+              changes_saved: "変更が保存されました"
+            destroy:
+              security_key_removed: "%{name}が削除されました"
+          totps:
+            create:
+              code_didnt_work: "このコードは機能しませんでした。もう一度お試しください"
+    user_mailer:
+      subjects:
+        password_reset: "パスワードをリセット"
+        email_verification: "メールアドレスを認証"
+        passwordless: "ログインリンク"
+        invitation_instructions: "招待手順"
+      email_verification:
+        greeting: "こんにちは、"
+        confirmation_text: "%{email}があなたのアカウントで使用したいメールアドレスであることを確認します。パスワードを忘れた場合、このアドレスにリセットリンクを送信します。"
+        must_confirm: "このメールを受け取ったことを確認するため、下記のリンクをクリックする必要があります。"
+        confirm_link: "はい、このメールをアカウントに使用します"
+        help_text: "ご質問やお困りですか？このメールに返信していただければ、サポートチームがお手伝いいたします。"
+      invitation_instructions:
+        greeting: "こんにちは、"
+        invitation_text: "誰かがあなたをアプリケーションに招待しました。下記のリンクから受け入れることができます。"
+        accept_invitation: "招待を受け入れる"
+        ignore_text: "招待を受けたくない場合は、このメールを無視してください。上記のリンクにアクセスしてパスワードを設定するまで、アカウントは作成されません。"
+        help_text: "ご質問やお困りですか？このメールに返信していただければ、サポートチームがお手伝いいたします。"
+      password_reset:
+        greeting: "こんにちは、"
+        reset_text: "%{email}のパスワードを思い出せませんか？大丈夫です。そんな時は下記のリンクから新しいパスワードを作成してください。"
+        reset_link: "パスワードをリセット"
+        ignore_text: "パスワードのリセットをリクエストしていない場合は、このメールを無視してください。20分後に有効期限が切れます。このメールアカウントにアクセスできる人だけがパスワードをリセットできます。"
+        help_text: "ご質問やお困りですか？このメールに返信していただければ、サポートチームがお手伝いいたします。"
+      passwordless:
+        greeting: "こんにちは、"
+        magic_link_text: "マジックログインリンクをリクエストしました。こちらです："
+        sign_in_link: "パスワードなしでログイン"
+        help_text: "ご質問やお困りですか？このメールに返信していただければ、サポートチームがお手伝いいたします。"

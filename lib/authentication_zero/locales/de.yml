@@ -1,0 +1,270 @@
+de:
+  authentication_zero:
+    home:
+      index:
+        signed_as: "Angemeldet als %{email}"
+        login_and_verification: "Anmeldung und Verifizierung"
+        change_password: "Passwort ändern"
+        change_email_address: "E-Mail-Adresse ändern"
+        two_factor_authentication: "Zwei-Faktor-Authentifizierung"
+        recovery_codes: "Wiederherstellungscodes"
+        security_keys: "Sicherheitsschlüssel"
+        send_invitation: "Einladung senden"
+        signin_as_last_user: "Als letzter Benutzer anmelden"
+        access_history: "Zugriffsverlauf"
+        devices_sessions: "Geräte & Sitzungen"
+        activity_log: "Aktivitätsprotokoll"
+        log_out: "Abmelden"
+    authentications:
+      events:
+        index:
+          activity_log: "Aktivitätsprotokoll"
+          user_agent: "User-Agent:"
+          action: "Aktion:"
+          ip_address: "IP-Adresse:"
+          created_at: "Erstellt am:"
+          back: "Zurück"
+    identity:
+      emails:
+        edit:
+          change_your_email: "Ihre E-Mail ändern"
+          verify_your_email: "Ihre E-Mail verifizieren"
+          verification_sent: "Wir haben eine Verifizierungs-E-Mail an die unten stehende Adresse gesendet. Überprüfen Sie diese E-Mail und folgen Sie den Anweisungen, um zu bestätigen, dass es Ihre E-Mail-Adresse ist."
+          re_send_verification_email: "Verifizierungs-E-Mail erneut senden"
+          new_email: "Neue E-Mail"
+          password_challenge: "Passwort-Herausforderung"
+          save_changes: "Änderungen speichern"
+          back: "Zurück"
+      password_resets:
+        edit:
+          reset_your_password: "Ihr Passwort zurücksetzen"
+          new_password: "Neues Passwort"
+          confirm_new_password: "Neues Passwort bestätigen"
+          password_minimum: "Mindestens 12 Zeichen."
+          save_changes: "Änderungen speichern"
+        new:
+          forgot_your_password: "Passwort vergessen?"
+          send_password_reset_email: "E-Mail zum Zurücksetzen des Passworts senden"
+    invitations:
+      new:
+          send_invitation: "Einladung senden"
+          send_an_invitation: "Eine Einladung senden"
+          back: "Zurück"
+    passwords:
+      edit:
+          change_your_password: "Ihr Passwort ändern"
+          new_password: "Neues Passwort"
+          confirm_new_password: "Neues Passwort bestätigen"
+          password_minimum: "Mindestens 12 Zeichen."
+          save_changes: "Änderungen speichern"
+          back: "Zurück"
+    registrations:
+      new:
+          sign_up: "Registrieren"
+          password_minimum: "Mindestens 12 Zeichen."
+    sessions:
+      index:
+          devices_sessions: "Geräte & Sitzungen"
+          user_agent: "User-Agent:"
+          ip_address: "IP-Adresse:"
+          created_at: "Erstellt am:"
+          log_out: "Abmelden"
+          back: "Zurück"
+      new:
+          sign_in: "Anmelden"
+          sign_in_without_password: "Ohne Passwort anmelden"
+          sign_in_with_omniauth: "Mit OmniAuth anmelden"
+          sign_up: "Registrieren"
+          forgot_your_password: "Passwort vergessen?"
+      passwordlesses:
+        new:
+          sign_in_without_password: "Ohne Passwort anmelden"
+          sign_in: "Anmelden"
+      sudos:
+        new:
+          enter_password_to_continue: "Geben Sie Ihr Passwort ein, um fortzufahren"
+          continue: "Fortfahren"
+          why_asking: "Warum fragen Sie mich danach?"
+          protection_explanation: "Um Ihr Konto besser zu schützen, bitten wir Sie gelegentlich, Ihr Passwort zu bestätigen, bevor Sie sensible Aktionen ausführen."
+          forgot_password: "Passwort vergessen?"
+          reset_help: "Wir helfen Ihnen dabei, %{link}, damit Sie fortfahren können."
+          reset_link_text: "es zurückzusetzen"
+    two_factor_authentication:
+      challenge:
+        recovery_codes:
+          new:
+            enter_recovery_code: "OK, geben Sie unten einen Ihrer Wiederherstellungscodes ein:"
+            continue: "Fortfahren"
+            access_instructions: "Um auf Ihr Konto zuzugreifen, geben Sie einen der Wiederherstellungscodes ein (z. B. xxxxxxxxxx), die Sie beim Einrichten Ihres Zwei-Faktor-Authentifizierungsgeräts gespeichert haben."
+        security_keys:
+          new:
+            verify_with_security_key: "Mit Ihrem Sicherheitsschlüssel verifizieren."
+            use_security_key: "Sicherheitsschlüssel verwenden"
+            security_key_instructions: "Halten Sie Ihren Sicherheitsschlüssel bereit. Wenn es sich um einen USB-Typ handelt, schließen Sie ihn jetzt an und drücken Sie die Aktivierungstaste, wenn Sie dazu aufgefordert werden."
+        totps:
+          new:
+            enter_2fa_code: "Öffnen Sie als Nächstes die 2FA-Authentifizierungs-App auf Ihrem Telefon und geben Sie den sechsstelligen Code unten ein:"
+            verify: "Verifizieren"
+            dont_have_phone: "Haben Sie Ihr Telefon nicht dabei?"
+            use_recovery_code: "Verwenden Sie einen Wiederherstellungscode, um auf Ihr Konto zuzugreifen."
+            use_security_key: "Verwenden Sie einen Sicherheitsschlüssel, um auf Ihr Konto zuzugreifen."
+      profile:
+        recovery_codes:
+          index:
+            two_factor_recovery_codes: "Zwei-Faktor-Wiederherstellungscodes"
+            recovery_codes_description: "Wiederherstellungscodes bieten eine Möglichkeit, sich anzumelden, wenn Sie Ihr Telefon verlieren (oder es nicht dabei haben). Speichern Sie diese und bewahren Sie sie an einem sicheren Ort auf."
+            ok_done: "OK, ich bin fertig"
+            need_new_codes: "Brauchen Sie neue Wiederherstellungscodes?"
+            new_codes_warning: "Wenn Sie glauben, dass Ihre Codes in die falschen Hände geraten sind, können Sie einen neuen Satz erhalten. Stellen Sie sicher, dass Sie die neuen speichern, da die alten Codes nicht mehr funktionieren werden."
+            generate_new_codes: "Neue Wiederherstellungscodes generieren"
+        security_keys:
+          _form_confirm:
+            one_more_step: "Ein weiterer Schritt. Bitte geben Sie diesem Sicherheitsschlüssel einen Spitznamen, damit Sie sich daran erinnern können."
+            name: "Name"
+            example: "z. B. Macbook Touch ID"
+            save: "Speichern"
+          _form_edit:
+            name: "Name"
+            example: "z. B. Macbook Touch ID"
+            save_changes: "Änderungen speichern"
+            remove_security_key: "Diesen Sicherheitsschlüssel entfernen..."
+          edit:
+            edit_security_key: "Sicherheitsschlüssel bearbeiten"
+          index:
+            security_keys: "Sicherheitsschlüssel"
+            security_keys_description: "Ein Sicherheitsschlüssel ist ein Hardwaregerät, das zur Verifizierung Ihrer Identität verwendet wird. Zum Beispiel ein eingebauter Fingerabdruckleser, ein anschließbarer USB-Schlüssel oder ein Anmeldesystem wie Windows Hello."
+            add_security_key: "Sicherheitsschlüssel hinzufügen"
+            back: "Zurück"
+          new:
+            add_security_key: "Einen Sicherheitsschlüssel hinzufügen"
+            ready_instructions: "Halten Sie Ihren Sicherheitsschlüssel bereit. Wenn es sich um einen USB-Typ handelt, schließen Sie ihn jetzt an und drücken Sie die Aktivierungstaste, wenn Sie dazu aufgefordert werden."
+            im_ready: "Ich bin bereit, los geht's"
+        totps:
+          new:
+            replace_existing_2fa: "Möchten Sie Ihre bestehende 2FA-Einrichtung ersetzen?"
+            already_protected: "Ihr Konto ist bereits mit Zwei-Faktor-Authentifizierung geschützt. Sie können diese Einrichtung ersetzen, wenn Sie zu einem neuen Telefon oder einer neuen Authentifizierungs-App wechseln möchten."
+            continue_warning: "Möchten Sie fortfahren? Ihre bestehende 2FA-Einrichtung wird nicht mehr funktionieren."
+            yes_replace: "Ja, meine 2FA-Einrichtung ersetzen"
+            upgrade_security: "Verbessern Sie Ihre Sicherheit mit 2FA"
+            step1_get_app: "Schritt 1: Eine Authentifizierungs-App herunterladen"
+            get_app_instructions: "Zuerst benötigen Sie eine 2FA-Authentifizierungs-App auf Ihrem Telefon. %{strong_text}"
+            skip_if_have: "Wenn Sie bereits eine haben, überspringen Sie Schritt 2."
+            recommend_app: "Wenn Sie keine haben oder unsicher sind, empfehlen wir Microsoft Authenticator. Sie können es kostenlos im Apple App Store für iPhone oder Google Play Store für Android herunterladen. Bitte nehmen Sie Ihr Telefon, suchen Sie im Store und installieren Sie es jetzt."
+            step2_scan_enter: "Schritt 2: Scannen + Code eingeben"
+            scan_instructions: "Öffnen Sie als Nächstes die Authentifizierungs-App, tippen Sie auf \"QR-Code scannen\" oder \"+\", und wenn Sie dazu aufgefordert werden, richten Sie die Kamera Ihres Telefons auf das QR-Code-Bild unten."
+            point_camera: "Richten Sie Ihre Kamera hierher"
+            enter_code_instructions: "Nach dem Scannen mit Ihrer Kamera generiert die App einen sechsstelligen Code. Geben Sie ihn hier ein:"
+            verify_activate: "Verifizieren und aktivieren"
+            back: "Zurück"
+    controllers:
+      invitations:
+        create:
+          invitation_sent: "Eine Einladungs-E-Mail wurde an %{email} gesendet"
+      masquerades:
+        create:
+          signed_in_successfully: "Erfolgreich angemeldet"
+        authorize:
+          must_be_in_development: "Sie müssen sich in der Entwicklungsumgebung befinden"
+      passwords:
+        update:
+          password_changed: "Ihr Passwort wurde geändert"
+      registrations:
+        create:
+          welcome_signed_up: "Willkommen! Sie haben sich erfolgreich registriert"
+      sessions:
+        create:
+          signed_in_successfully: "Erfolgreich angemeldet"
+          incorrect_email_or_password: "Diese E-Mail oder dieses Passwort ist falsch"
+        destroy:
+          session_logged_out: "Diese Sitzung wurde beendet"
+      identity:
+        email_verifications:
+          show:
+            thank_you_verified: "Vielen Dank für die Verifizierung Ihrer E-Mail-Adresse"
+          create:
+            verification_email_sent: "Wir haben eine Verifizierungs-E-Mail an Ihre E-Mail-Adresse gesendet"
+        emails:
+          update:
+            email_changed: "Ihre E-Mail wurde geändert"
+        password_resets:
+          create:
+            check_email_reset_instructions: "Überprüfen Sie Ihre E-Mail auf Anweisungen zum Zurücksetzen"
+            cant_reset_until_verified: "Sie können Ihr Passwort erst zurücksetzen, nachdem Sie Ihre E-Mail verifiziert haben"
+          update:
+            password_reset_success: "Ihr Passwort wurde erfolgreich zurückgesetzt. Bitte melden Sie sich an"
+          set_user:
+            invalid_reset_link: "Dieser Link zum Zurücksetzen des Passworts ist ungültig"
+      sessions:
+        omniauth:
+          create:
+            signed_in_successfully: "Erfolgreich angemeldet"
+            authentication_failed: "Authentifizierung fehlgeschlagen"
+        passwordlesses:
+          edit:
+            signed_in_successfully: "Erfolgreich angemeldet"
+          create:
+            check_email_sign_in_instructions: "Überprüfen Sie Ihre E-Mail auf Anweisungen zur Anmeldung"
+            cant_sign_in_until_verified: "Sie können sich erst anmelden, nachdem Sie Ihre E-Mail verifiziert haben"
+          set_user:
+            invalid_sign_in_link: "Dieser Anmeldelink ist ungültig"
+        sudos:
+          create:
+            incorrect_password: "Das eingegebene Passwort ist falsch"
+      two_factor_authentication:
+        challenge:
+          recovery_codes:
+            create:
+              code_didnt_work: "Dieser Code hat nicht funktioniert. Bitte versuchen Sie es erneut"
+            set_user:
+              taking_too_long: "Das dauert zu lange. Bitte geben Sie Ihr Passwort erneut ein und versuchen Sie es noch einmal"
+          security_keys:
+            create:
+              verification_failed: "Verifizierung fehlgeschlagen: %{error}"
+            set_user:
+              taking_too_long: "Das dauert zu lange. Bitte geben Sie Ihr Passwort erneut ein und versuchen Sie es noch einmal"
+          totps:
+            create:
+              code_didnt_work: "Dieser Code hat nicht funktioniert. Bitte versuchen Sie es erneut"
+            set_user:
+              taking_too_long: "Das dauert zu lange. Bitte geben Sie Ihr Passwort erneut ein und versuchen Sie es noch einmal"
+        profile:
+          recovery_codes:
+            create:
+              new_codes_generated: "Ihre neuen Wiederherstellungscodes wurden generiert"
+          security_keys:
+            update:
+              changes_saved: "Ihre Änderungen wurden gespeichert"
+            destroy:
+              security_key_removed: "%{name} wurde entfernt"
+          totps:
+            create:
+              code_didnt_work: "Dieser Code hat nicht funktioniert. Bitte versuchen Sie es erneut"
+    user_mailer:
+      subjects:
+        password_reset: "Ihr Passwort zurücksetzen"
+        email_verification: "Ihre E-Mail verifizieren"
+        passwordless: "Ihr Anmeldelink"
+        invitation_instructions: "Einladungsanweisungen"
+      email_verification:
+        greeting: "Hallo,"
+        confirmation_text: "Dies bestätigt, dass %{email} die E-Mail-Adresse ist, die Sie für Ihr Konto verwenden möchten. Wenn Sie jemals Ihr Passwort vergessen, senden wir den Reset-Link dorthin."
+        must_confirm: "Sie müssen den unten stehenden Link anklicken, um zu bestätigen, dass Sie diese E-Mail erhalten haben."
+        confirm_link: "Ja, verwenden Sie diese E-Mail für mein Konto"
+        help_text: "Haben Sie Fragen oder brauchen Sie Hilfe? Antworten Sie einfach auf diese E-Mail und unser Support-Team wird Ihnen helfen."
+      invitation_instructions:
+        greeting: "Hallo,"
+        invitation_text: "Jemand hat Sie zu der Anwendung eingeladen, Sie können sie über den unten stehenden Link akzeptieren."
+        accept_invitation: "Einladung akzeptieren"
+        ignore_text: "Wenn Sie die Einladung nicht akzeptieren möchten, ignorieren Sie diese E-Mail bitte. Ihr Konto wird erst erstellt, wenn Sie den oben stehenden Link aufrufen und Ihr Passwort festlegen."
+        help_text: "Haben Sie Fragen oder brauchen Sie Hilfe? Antworten Sie einfach auf diese E-Mail und unser Support-Team wird Ihnen helfen."
+      password_reset:
+        greeting: "Hallo,"
+        reset_text: "Können Sie sich nicht an Ihr Passwort für %{email} erinnern? Das ist in Ordnung, das passiert. Klicken Sie einfach den unten stehenden Link, um ein neues zu erstellen."
+        reset_link: "Mein Passwort zurücksetzen"
+        ignore_text: "Wenn Sie kein Zurücksetzen des Passworts angefordert haben, können Sie diese E-Mail sicher ignorieren. Sie läuft in 20 Minuten ab. Nur jemand mit Zugriff auf dieses E-Mail-Konto kann Ihr Passwort zurücksetzen."
+        help_text: "Haben Sie Fragen oder brauchen Sie Hilfe? Antworten Sie einfach auf diese E-Mail und unser Support-Team wird Ihnen helfen."
+      passwordless:
+        greeting: "Hallo,"
+        magic_link_text: "Sie haben einen magischen Anmeldelink angefordert. Hier ist er:"
+        sign_in_link: "Ohne Passwort anmelden"
+        help_text: "Haben Sie Fragen oder brauchen Sie Hilfe? Antworten Sie einfach auf diese E-Mail und unser Support-Team wird Ihnen helfen."
