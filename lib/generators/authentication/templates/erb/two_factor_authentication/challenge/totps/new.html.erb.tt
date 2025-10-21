@@ -3,22 +3,22 @@
 <%%= form_with(url: two_factor_authentication_challenge_totp_path) do |form| %>
   <div>
     <%%= form.label :code do %>
-      <h1>Next, open the 2FA authenticator app on your phone and type the six digit code below:</h1>
+      <h1><%%= t('authentication_zero.two_factor_authentication.challenge.totps.new.enter_2fa_code') %></h1>
     <%% end %>
     <%%= form.text_field :code, autofocus: true, required: true, autocomplete: :off %>
   </div>
 
   <div>
-    <%%= form.submit "Verify" %>
+    <%%= form.submit t('authentication_zero.two_factor_authentication.challenge.totps.new.verify') %>
   </div>
 <%% end %>
 
 <div>
-  <p><strong>Don't have your phone?</strong></p>
-  <div><%%= link_to "Use a recovery code to access your account.", new_two_factor_authentication_challenge_recovery_codes_path %></div>
+  <p><strong><%%= t('authentication_zero.two_factor_authentication.challenge.totps.new.dont_have_phone') %></strong></p>
+  <div><%%= link_to t('authentication_zero.two_factor_authentication.challenge.totps.new.use_recovery_code'), new_two_factor_authentication_challenge_recovery_codes_path %></div>
   <%- if webauthn? %>
   <%% if @user.security_keys.exists? %>
-    <div><%%= link_to "Use a security key to access your account.", new_two_factor_authentication_challenge_security_keys_path %></div>
+    <div><%%= link_to t('authentication_zero.two_factor_authentication.challenge.totps.new.use_security_key'), new_two_factor_authentication_challenge_security_keys_path %></div>
   <%% end %>
   <%- end -%>
 </div>

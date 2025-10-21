@@ -1,4 +1,4 @@
-<h1>Sign up</h1>
+<h1><%%= t('authentication_zero.registrations.new.sign_up') %></h1>
 
 <%%= form_with(url: sign_up_path) do |form| %>
   <%% if @user.errors.any? %>
@@ -21,7 +21,7 @@
   <div>
     <%%= form.label :password, style: "display: block" %>
     <%%= form.password_field :password, required: true, autocomplete: "new-password" %>
-    <div>12 characters minimum.</div>
+    <div><%%= t('authentication_zero.registrations.new.password_minimum') %></div>
   </div>
 
   <div>
@@ -30,6 +30,6 @@
   </div>
 
   <div>
-    <%%= form.submit "Sign up" %>
+    <%%= form.submit t('authentication_zero.registrations.new.sign_up') %>
   </div>
 <%% end %>

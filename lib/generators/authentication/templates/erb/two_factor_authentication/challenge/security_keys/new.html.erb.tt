@@ -6,7 +6,7 @@
 
   <p data-web-authn-target="error" style="color: red" hidden></p>
 
-  <h1>Verify with your security key.</h1>
-  <%%= button_tag "Use security key", type: :button, data: { web_authn_target: "button", action: "web-authn#getCredential" } %>
-  <p>Have your security key ready. If it's the USB kind insert it now and then, if it has one, press the activation button when asked.</p>
+  <h1><%%= t('authentication_zero.two_factor_authentication.challenge.security_keys.new.verify_with_security_key') %></h1>
+  <%%= button_tag t('authentication_zero.two_factor_authentication.challenge.security_keys.new.use_security_key'), type: :button, data: { web_authn_target: "button", action: "web-authn#getCredential" } %>
+  <p><%%= t('authentication_zero.two_factor_authentication.challenge.security_keys.new.security_key_instructions') %></p>
 </div>

@@ -1,44 +1,44 @@
 <p style="color: red"><%%= alert %></p>
 
 <%% if Current.user.otp_required_for_sign_in? %>
-  <h1>Want to replace your existing 2FA setup?</h1>
+  <h1><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.replace_existing_2fa') %></h1>
 
-  <p>Your account is already protected with two-factor authentication. You can replace that setup if you want to switch to a new phone or authenticator app.</p>
+  <p><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.already_protected') %></p>
 
-  <p><strong>Do you want to continue? Your existing 2FA setup will no longer work.</strong></p>
+  <p><strong><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.continue_warning') %></strong></p>
 
-  <%%= button_to "Yes, replace my 2FA setup", two_factor_authentication_profile_totp_path, method: :patch %>
+  <%%= button_to t('authentication_zero.two_factor_authentication.profile.totps.new.yes_replace'), two_factor_authentication_profile_totp_path, method: :patch %>
 
   <hr>
 <%% end %>
 
-<h1>Upgrade your security with 2FA</h1>
+<h1><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.upgrade_security') %></h1>
 
-<h2>Step 1: Get an Authenticator App</h2>
-<p>First, you'll need a 2FA authenticator app on your phone. <strong>If you already have one, skip to step 2.</strong></p>
-<p><strong>If you don't have one, or you aren't sure, we recommend Microsoft Authenticator</strong>. You can download it free on the Apple App Store for iPhone, or Google Play Store for Android. Please grab your phone, search the store, and install it now.</p>
+<h2><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.step1_get_app') %></h2>
+<p><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.get_app_instructions') %></p>
+<p><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.recommend_app') %></p>
 
-<h2>Step 2: Scan + Enter the Code</h2>
-<p>Next, open the authenticator app, tap "Scan QR code" or "+", and, when it asks, point your phone's camera at this QR code picture below.</p>
+<h2><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.step2_scan_enter') %></h2>
+<p><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.scan_instructions') %></p>
 
 <figure>
   <%%= image_tag @qr_code.as_png(resize_exactly_to: 200).to_data_url%>
-  <figcaption>Point your camera here</figcaption>
+  <figcaption><%%= t('authentication_zero.two_factor_authentication.profile.totps.new.point_camera') %></figcaption>
 </figure>
 
 <%%= form_with(url: two_factor_authentication_profile_totp_path) do |form| %>
   <div>
-    <%%= form.label :code, "After scanning with your camera, the app will generate a six-digit code. Enter it here:", style: "display: block" %>
+    <%%= form.label :code, t('authentication_zero.two_factor_authentication.profile.totps.new.enter_code_instructions'), style: "display: block" %>
     <%%= form.text_field :code, required: true, autofocus: true, autocomplete: :off %>
   </div>
 
   <div>
-    <%%= form.submit "Verify and activate" %>
+    <%%= form.submit t('authentication_zero.two_factor_authentication.profile.totps.new.verify_activate') %>
   </div>
 <%% end %>
 
 <br>
 
 <div>
-  <%%= link_to "Back", root_path %>
+  <%%= link_to t('authentication_zero.two_factor_authentication.profile.totps.new.back'), root_path %>
 </div>

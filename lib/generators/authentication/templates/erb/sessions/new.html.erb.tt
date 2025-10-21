@@ -1,7 +1,7 @@
 <p style="color: green"><%%= notice %></p>
 <p style="color: red"><%%= alert %></p>
 
-<h1>Sign in</h1>
+<h1><%%= t('authentication_zero.sessions.new.sign_in') %></h1>
 
 <%%= form_with(url: sign_in_path) do |form| %>
   <div>
@@ -15,7 +15,7 @@
   </div>
 
   <div>
-    <%%= form.submit "Sign in" %>
+    <%%= form.submit t('authentication_zero.sessions.new.sign_in') %>
   </div>
 <%% end %>
 
@@ -23,18 +23,18 @@
 
 <%- if passwordless? %>
 <div>
-  <%%= link_to "Sign in without password", new_sessions_passwordless_path %>
+  <%%= link_to t('authentication_zero.sessions.new.sign_in_without_password'), new_sessions_passwordless_path %>
 </div>
 <%- end -%>
 <%- if omniauthable? %>
 <div>
-  <%%= button_to "Sign in with OmniAuth", "/auth/developer", "data-turbo" => false %>
+  <%%= button_to t('authentication_zero.sessions.new.sign_in_with_omniauth'), "/auth/developer", "data-turbo" => false %>
 </div>
 <%- end -%>
 
 <br>
 
 <div>
-  <%%= link_to "Sign up", sign_up_path %> |
-  <%%= link_to "Forgot your password?", new_identity_password_reset_path %>
+  <%%= link_to t('authentication_zero.sessions.new.sign_up'), sign_up_path %> |
+  <%%= link_to t('authentication_zero.sessions.new.forgot_your_password'), new_identity_password_reset_path %>
 </div>

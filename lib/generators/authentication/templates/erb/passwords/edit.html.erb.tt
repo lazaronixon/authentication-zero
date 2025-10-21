@@ -1,6 +1,6 @@
 <p style="color: red"><%%= alert %></p>
 
-<h1>Change your password</h1>
+<h1><%%= t('authentication_zero.passwords.edit.change_your_password') %></h1>
 
 <%%= form_with(url: password_path, method: :patch) do |form| %>
   <%% if @user.errors.any? %>
@@ -16,28 +16,28 @@
   <%% end %>
 
   <div>
-    <%%= form.label :password_challenge, style: "display: block" %>
+    <%%= form.label :password_challenge, t('authentication_zero.passwords.edit.password_challenge'), style: "display: block" %>
     <%%= form.password_field :password_challenge, required: true, autofocus: true, autocomplete: "current-password" %>
   </div>
 
   <div>
-    <%%= form.label :password, "New password", style: "display: block" %>
+    <%%= form.label :password, t('authentication_zero.passwords.edit.new_password'), style: "display: block" %>
     <%%= form.password_field :password, required: true, autocomplete: "new-password" %>
-    <div>12 characters minimum.</div>
+    <div><%%= t('authentication_zero.passwords.edit.password_minimum') %></div>
   </div>
 
   <div>
-    <%%= form.label :password_confirmation, "Confirm new password", style: "display: block" %>
+    <%%= form.label :password_confirmation, t('authentication_zero.passwords.edit.confirm_new_password'), style: "display: block" %>
     <%%= form.password_field :password_confirmation, required: true, autocomplete: "new-password" %>
   </div>
 
   <div>
-    <%%= form.submit "Save changes" %>
+    <%%= form.submit t('authentication_zero.passwords.edit.save_changes') %>
   </div>
 <%% end %>
 
 <br>
 
 <div>
-  <%%= link_to "Back", root_path %>
+  <%%= link_to t('authentication_zero.passwords.edit.back'), root_path %>
 </div>

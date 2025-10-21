@@ -1,4 +1,4 @@
-<h1>Reset your password</h1>
+<h1><%%= t('authentication_zero.identity.password_resets.edit.reset_your_password') %></h1>
 
 <%%= form_with(url: identity_password_reset_path, method: :patch) do |form| %>
   <%% if @user.errors.any? %>
@@ -16,17 +16,17 @@
   <%%= form.hidden_field :sid, value: params[:sid] %>
 
   <div>
-    <%%= form.label :password, "New password", style: "display: block" %>
+    <%%= form.label :password, t('authentication_zero.identity.password_resets.edit.new_password'), style: "display: block" %>
     <%%= form.password_field :password, required: true, autofocus: true, autocomplete: "new-password" %>
-    <div>12 characters minimum.</div>
+    <div><%%= t('authentication_zero.identity.password_resets.edit.password_minimum') %></div>
   </div>
 
   <div>
-    <%%= form.label :password_confirmation, "Confirm new password", style: "display: block" %>
+    <%%= form.label :password_confirmation, t('authentication_zero.identity.password_resets.edit.confirm_new_password'), style: "display: block" %>
     <%%= form.password_field :password_confirmation, required: true, autocomplete: "new-password" %>
   </div>
 
   <div>
-    <%%= form.submit "Save changes" %>
+    <%%= form.submit t('authentication_zero.identity.password_resets.edit.save_changes') %>
   </div>
 <%% end %>

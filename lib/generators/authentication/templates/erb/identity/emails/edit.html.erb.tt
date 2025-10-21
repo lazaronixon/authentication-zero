@@ -1,11 +1,11 @@
 <p style="color: red"><%%= alert %></p>
 
 <%% if Current.user.verified? %>
-  <h1>Change your email</h1>
+  <h1><%%= t('authentication_zero.identity.emails.edit.change_your_email') %></h1>
 <%% else %>
-  <h1>Verify your email</h1>
-  <p>We sent a verification email to the address below. Check that email and follow those instructions to confirm it's your email address.</p>
-  <p><%%= button_to "Re-send verification email", identity_email_verification_path %></p>
+  <h1><%%= t('authentication_zero.identity.emails.edit.verify_your_email') %></h1>
+  <p><%%= t('authentication_zero.identity.emails.edit.verification_sent') %></p>
+  <p><%%= button_to t('authentication_zero.identity.emails.edit.re_send_verification_email'), identity_email_verification_path %></p>
 <%% end %>
 
 <%%= form_with(url: identity_email_path, method: :patch) do |form| %>
@@ -22,22 +22,22 @@
   <%% end %>
 
   <div>
-    <%%= form.label :email, "New email", style: "display: block" %>
+    <%%= form.label :email, t('authentication_zero.identity.emails.edit.new_email'), style: "display: block" %>
     <%%= form.email_field :email, required: true, autofocus: true %>
   </div>
 
   <div>
-    <%%= form.label :password_challenge, style: "display: block" %>
+    <%%= form.label :password_challenge, t('authentication_zero.identity.emails.edit.password_challenge'), style: "display: block" %>
     <%%= form.password_field :password_challenge, required: true, autocomplete: "current-password" %>
   </div>
 
   <div>
-    <%%= form.submit "Save changes" %>
+    <%%= form.submit t('authentication_zero.identity.emails.edit.save_changes') %>
   </div>
 <%% end %>
 
 <br>
 
 <div>
-  <%%= link_to "Back", root_path %>
+  <%%= link_to t('authentication_zero.identity.emails.edit.back'), root_path %>
 </div>

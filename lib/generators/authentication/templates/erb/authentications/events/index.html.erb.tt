@@ -1,25 +1,25 @@
-<h1>Activity Log</h1>
+<h1><%%= t('authentication_zero.authentications.events.index.activity_log') %></h1>
 
 <div id="sessions">
   <%% @events.each do |event| %>
     <div id="<%%= dom_id event %>">
       <p>
-        <strong>User Agent:</strong>
+        <strong><%%= t('authentication_zero.authentications.events.index.user_agent') %></strong>
         <%%= event.user_agent %>
       </p>
 
       <p>
-        <strong>Action:</strong>
+        <strong><%%= t('authentication_zero.authentications.events.index.action') %></strong>
         <%%= event.action %>
       </p>
 
       <p>
-        <strong>Ip Address:</strong>
+        <strong><%%= t('authentication_zero.authentications.events.index.ip_address') %></strong>
         <%%= event.ip_address %>
       </p>
 
       <p>
-        <strong>Created at:</strong>
+        <strong><%%= t('authentication_zero.authentications.events.index.created_at') %></strong>
         <%%= event.created_at %>
       </p>
     </div>
@@ -29,5 +29,5 @@
 <br>
 
 <div>
-  <%%= link_to "Back", root_path %>
+  <%%= link_to t('authentication_zero.authentications.events.index.back'), root_path %>
 </div>

@@ -1,6 +1,6 @@
 <p style="color: red"><%%= alert %></p>
 
-<h1>Enter your password to continue</h1>
+<h1><%%= t('authentication_zero.sessions.sudos.new.enter_password_to_continue') %></h1>
 
 <%%= form_with(url: sessions_sudo_path) do |form| %>
 
@@ -11,18 +11,18 @@
   </div>
 
   <div>
-    <%%= form.submit "Continue" %>
+    <%%= form.submit t('authentication_zero.sessions.sudos.new.continue') %>
   </div>
 <%% end %>
 
 <br>
 
 <p>
-  <strong>Why are you asking me to do this?</strong><br>
-  To better protect your account, we'll occasionally ask you to confirm your password before performing sensitive actions.
+  <strong><%%= t('authentication_zero.sessions.sudos.new.why_asking') %></strong><br>
+  <%%= t('authentication_zero.sessions.sudos.new.protection_explanation') %>
 </p>
 
 <p>
-  <strong>Forgot your password?</strong><br>
-  We'll help you <%%= link_to "reset it", new_identity_password_reset_path %> so you can continue.
+  <strong><%%= t('authentication_zero.sessions.sudos.new.forgot_password') %></strong><br>
+  <%%= t('authentication_zero.sessions.sudos.new.reset_help', link: link_to(t('authentication_zero.sessions.sudos.new.reset_link_text'), new_identity_password_reset_path)) %>
 </p>

@@ -1,16 +1,16 @@
 <p style="color: green"><%%= notice %></p>
 
-<h1>Two-factor recovery codes</h1>
-<p>Recovery codes provide a way to log in if you lose your phone (or don't have it with you). Save these and keep them somewhere safe.</p>
+<h1><%%= t('authentication_zero.two_factor_authentication.profile.recovery_codes.index.two_factor_recovery_codes') %></h1>
+<p><%%= t('authentication_zero.two_factor_authentication.profile.recovery_codes.index.recovery_codes_description') %></p>
 
 <ul><%%= render @recovery_codes %></ul>
 
-<div><%%= link_to "OK, I'm done", root_path %></div>
+<div><%%= link_to t('authentication_zero.two_factor_authentication.profile.recovery_codes.index.ok_done'), root_path %></div>
 
 <hr>
 
-<h2>Need new recovery codes?</h2>
+<h2><%%= t('authentication_zero.two_factor_authentication.profile.recovery_codes.index.need_new_codes') %></h2>
 
-<p>If you think your codes have fallen into the wrong hands, you can get a new set. Be sure to save the new ones because the old codes will stop working.</p>
+<p><%%= t('authentication_zero.two_factor_authentication.profile.recovery_codes.index.new_codes_warning') %></p>
 
-<%%= button_to "Generate new recovery codes", two_factor_authentication_profile_recovery_codes_path %>
+<%%= button_to t('authentication_zero.two_factor_authentication.profile.recovery_codes.index.generate_new_codes'), two_factor_authentication_profile_recovery_codes_path %>

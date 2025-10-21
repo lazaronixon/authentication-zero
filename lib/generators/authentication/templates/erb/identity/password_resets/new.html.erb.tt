@@ -1,6 +1,6 @@
 <p style="color: red"><%%= alert %></p>
 
-<h1>Forgot your password?</h1>
+<h1><%%= t('authentication_zero.identity.password_resets.new.forgot_your_password') %></h1>
 
 <%%= form_with(url: identity_password_reset_path) do |form| %>
   <div>
@@ -9,6 +9,6 @@
   </div>
 
   <div>
-    <%%= form.submit "Send password reset email" %>
+    <%%= form.submit t('authentication_zero.identity.password_resets.new.send_password_reset_email') %>
   </div>
 <%% end %>

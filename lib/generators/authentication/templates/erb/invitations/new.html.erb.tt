@@ -1,6 +1,6 @@
 <p style="color: green"><%%= notice %></p>
 
-<h1>Send invitation</h1>
+<h1><%%= t('authentication_zero.invitations.new.send_invitation') %></h1>
 
 <%%= form_with(url: invitation_path) do |form| %>
   <%% if @user.errors.any? %>
@@ -21,12 +21,12 @@
   </div>
 
   <div>
-    <%%= form.submit "Send an invitation" %>
+    <%%= form.submit t('authentication_zero.invitations.new.send_an_invitation') %>
   </div>
 <%% end %>
 
 <br>
 
 <div>
-  <%%= link_to "Back", root_path %>
+  <%%= link_to t('authentication_zero.invitations.new.back'), root_path %>
 </div>

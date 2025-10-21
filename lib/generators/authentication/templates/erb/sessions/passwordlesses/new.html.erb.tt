@@ -1,6 +1,6 @@
 <p style="color: red"><%%= alert %></p>
 
-<h1>Sign in without password</h1>
+<h1><%%= t('authentication_zero.sessions.passwordlesses.new.sign_in_without_password') %></h1>
 
 <%%= form_with(url: sessions_passwordless_path) do |form| %>
   <div>
@@ -9,6 +9,6 @@
   </div>
 
   <div>
-    <%%= form.submit "Sign in" %>
+    <%%= form.submit t('authentication_zero.sessions.passwordlesses.new.sign_in') %>
   </div>
 <%% end %>

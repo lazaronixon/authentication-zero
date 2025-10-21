@@ -1,48 +1,48 @@
 <p style="color: green"><%%= notice %></p>
 
-<p>Signed as <%%= Current.user.email %></p>
+<p><%%= t('authentication_zero.home.index.signed_as', email: Current.user.email) %></p>
 
-<h2>Login and verification</h2>
+<h2><%%= t('authentication_zero.home.index.login_and_verification') %></h2>
 
 <div>
-  <%%= link_to "Change password", edit_password_path %>
+  <%%= link_to t('authentication_zero.home.index.change_password'), edit_password_path %>
 </div>
 
 <div>
-  <%%= link_to "Change email address", edit_identity_email_path %>
+  <%%= link_to t('authentication_zero.home.index.change_email_address'), edit_identity_email_path %>
 </div>
 <%- if two_factor? %>
 <div>
-  <%%= link_to "Two-Factor Authentication", new_two_factor_authentication_profile_totp_path %>
+  <%%= link_to t('authentication_zero.home.index.two_factor_authentication'), new_two_factor_authentication_profile_totp_path %>
 </div>
 
 <%% if Current.user.otp_required_for_sign_in? %>
-  <div><%%= link_to "Recovery Codes", two_factor_authentication_profile_recovery_codes_path %></div>
+  <div><%%= link_to t('authentication_zero.home.index.recovery_codes'), two_factor_authentication_profile_recovery_codes_path %></div>
   <%- if webauthn? -%>
-  <div><%%= link_to "Security keys", two_factor_authentication_profile_security_keys_path %></div>
+  <div><%%= link_to t('authentication_zero.home.index.security_keys'), two_factor_authentication_profile_security_keys_path %></div>
   <%- end -%>
 <%% end %>
 <%- end -%>
 <%- if invitable? %>
 <div>
-  <%%= link_to "Send invitation", new_invitation_path %>
+  <%%= link_to t('authentication_zero.home.index.send_invitation'), new_invitation_path %>
 </div>
 <%- end -%>
 <%- if masqueradable? %>
-<%%= button_to "Signin as last user", user_masquerade_path(User.last) %>
+<%%= button_to t('authentication_zero.home.index.signin_as_last_user'), user_masquerade_path(User.last) %>
 <%- end -%>
 
-<h2>Access history</h2>
+<h2><%%= t('authentication_zero.home.index.access_history') %></h2>
 
 <div>
-  <%%= link_to "Devices & Sessions", sessions_path %>
+  <%%= link_to t('authentication_zero.home.index.devices_sessions'), sessions_path %>
 </div>
 <%- if options.trackable? %>
 <div>
-  <%%= link_to "Activity Log", authentications_events_path %>
+  <%%= link_to t('authentication_zero.home.index.activity_log'), authentications_events_path %>
 </div>
 <%- end -%>
 
 <br>
 
-<%%= button_to "Log out", Current.session, method: :delete %>
+<%%= button_to t('authentication_zero.home.index.log_out'), Current.session, method: :delete %>

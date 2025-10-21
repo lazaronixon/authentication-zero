@@ -1,17 +1,17 @@
 <%%= form_with(url: two_factor_authentication_profile_security_key_path, method: :patch) do |form| %>
   <div>
-    <%%= form.label :name, style: "display: block" %>
+    <%%= form.label :name, t('authentication_zero.two_factor_authentication.profile.security_keys._form_edit.name'), style: "display: block" %>
     <%%= form.text_field :name, value: @security_key.name, autofocus: true, required: true %>
-    <div>e.g., Macbook Touch ID</div>
+    <div><%%= t('authentication_zero.two_factor_authentication.profile.security_keys._form_edit.example') %></div>
   </div>
 
   <div>
-    <%%= form.submit "Save changes" %>
+    <%%= form.submit t('authentication_zero.two_factor_authentication.profile.security_keys._form_edit.save_changes') %>
   </div>
 <%% end %>
 
 <br>
 
 <div>
-  <%%= button_to "Remove this security key...", two_factor_authentication_profile_security_key_path(@security_key), method: :delete %>
+  <%%= button_to t('authentication_zero.two_factor_authentication.profile.security_keys._form_edit.remove_security_key'), two_factor_authentication_profile_security_key_path(@security_key), method: :delete %>
 </div>

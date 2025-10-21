@@ -5,8 +5,8 @@
 
   <p data-web-authn-target="error" style="color: red" hidden></p>
 
-  <h1>Add a security key</h1>
-  <p>Have your security key ready. If it's the USB kind insert it now and then, if it has one, press the activation button when asked.</p>
+  <h1><%%= t('authentication_zero.two_factor_authentication.profile.security_keys.new.add_security_key') %></h1>
+  <p><%%= t('authentication_zero.two_factor_authentication.profile.security_keys.new.ready_instructions') %></p>
 
-  <%%= button_tag "I'm ready, let's go", type: :button, data: { web_authn_target: "button", action: "web-authn#createCredential" } %>
+  <%%= button_tag t('authentication_zero.two_factor_authentication.profile.security_keys.new.im_ready'), type: :button, data: { web_authn_target: "button", action: "web-authn#createCredential" } %>
 </div>
