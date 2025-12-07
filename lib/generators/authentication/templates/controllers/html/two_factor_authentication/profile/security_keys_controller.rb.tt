@@ -23,12 +23,12 @@ class TwoFactorAuthentication::Profile::SecurityKeysController < ApplicationCont
 
   def update
     @security_key.update! name: params[:name]
-    redirect_to two_factor_authentication_profile_security_keys_path, notice: "Your changes have been saved"
+    redirect_to two_factor_authentication_profile_security_keys_path, status: :see_other, notice: "Your changes have been saved"
   end
 
   def destroy
     @security_key.destroy
-    redirect_to two_factor_authentication_profile_security_keys_path, notice: "#{@security_key.name} has been removed"
+    redirect_to two_factor_authentication_profile_security_keys_path, status: :see_other, notice: "#{@security_key.name} has been removed"
   end
 
   private
